@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.env
+tsc_error.log
